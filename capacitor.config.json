@@ -1,0 +1,5 @@
+{
+  "appId": "com.personalledger.app",
+  "appName": "小账本",
+  "webDir": "dist"
+}
